@@ -1,0 +1,13 @@
+synthetic-product-scenes-candidate/
+*.zip
+*.safetensors
+*.pt
+.env*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+assignment.1/sheets/*
+!assignment.1/sheets/detail.jpg
+!assignment.1/sheets/labels0.jpg
+!assignment.1/sheets/parts.jpg
+assignment.1/*.jsonl
